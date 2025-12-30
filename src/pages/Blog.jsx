@@ -16,7 +16,7 @@ const Blog = () => {
                 background: "linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 10%, #0A2C69 60%, #0A2C69 100%)"
             }}
         >
-            <div className="max-w-7xl mx-auto px-4 md:px-6">
+            <div className="max-w-7xl mx-auto px-6 md:px-12">
 
                 {/* --- HERO SECTION --- */}
                 <header className="mb-20">
