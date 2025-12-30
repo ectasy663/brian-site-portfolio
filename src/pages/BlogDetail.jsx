@@ -37,7 +37,7 @@ const BlogDetail = () => {
                     }}>
                 </div>
 
-                <div className="max-w-6xl mx-auto px-8 md:px-12 relative z-10">
+                <div className="max-w-7xl mx-auto px-6 md:px-10 relative z-10">
                     <Link to="/blog" className="inline-flex items-center bg-[#0A2C69]/5 hover:bg-[#0A2C69]/10 text-[#0A2C69] px-6 py-2.5 rounded-full mb-12 transition-all font-semibold border border-[#0A2C69]/10 group">
                         <ChevronLeft size={20} className="mr-2 group-hover:-translate-x-1 transition-transform" />
                         Back to articles
@@ -72,10 +72,10 @@ const BlogDetail = () => {
 
             {/* CONTENT SECTION */}
             <section className="pb-32">
-                <div className="max-w-6xl mx-auto px-8 md:px-12">
+                <div className="max-w-7xl mx-auto px-6 md:px-10">
                     <div className="grid lg:grid-cols-12 gap-16">
                         {/* Main Content */}
-                        <div className="lg:col-span-8 bg-white p-12 md:p-20 rounded-[40px] border border-slate-100 shadow-sm">
+                        <div className="lg:col-span-8 bg-white p-10 md:p-16 rounded-[40px] border border-slate-100 shadow-sm">
                             <div
                                 className="prose prose-xl max-w-none text-slate-700 leading-relaxed prose-p:mb-8 prose-headings:text-[#0A2C69] prose-headings:font-bold prose-strong:text-[#0A2C69]"
                                 dangerouslySetInnerHTML={{ __html: post.content }}
