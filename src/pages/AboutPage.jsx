@@ -144,83 +144,20 @@ const AboutPage = () => {
                         Strategic Advisory Firm.
                     </h2>
                 </div>
-
-                {/* Timeline/Journey Visualization */}
-                <div className="relative w-full max-w-6xl mx-auto mt-20 mb-12" style={{ transform: 'translate(0px, 500px)' }}>
-                    <svg className="w-full h-64" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-                        {/* Horizontal baseline */}
-                        <line x1="0" y1="150" x2="1200" y2="150" stroke="rgba(255,255,255,0.3)" strokeWidth="1" />
-
-                        {/* Wave lines connecting milestones */}
-                        <path d="M 0 150 Q 150 100, 300 150" stroke="#60A5FA" strokeWidth="2" fill="none" />
-                        <path d="M 0 150 Q 150 200, 300 150" stroke="#93C5FD" strokeWidth="1.5" fill="none" strokeDasharray="5,5" />
-
-                        <path d="M 300 150 Q 450 120, 600 150" stroke="#60A5FA" strokeWidth="2" fill="none" />
-                        <path d="M 300 150 Q 450 180, 600 150" stroke="#93C5FD" strokeWidth="1.5" fill="none" strokeDasharray="5,5" />
-
-                        <path d="M 600 150 Q 750 100, 900 150" stroke="#60A5FA" strokeWidth="2" fill="none" />
-                        <path d="M 600 150 Q 750 200, 900 150" stroke="#93C5FD" strokeWidth="1.5" fill="none" strokeDasharray="5,5" />
-
-                        <path d="M 900 150 Q 1050 120, 1200 150" stroke="#60A5FA" strokeWidth="2" fill="none" />
-                        <path d="M 900 150 Q 1050 180, 1200 150" stroke="#93C5FD" strokeWidth="1.5" fill="none" strokeDasharray="5,5" />
-
-                        {/* Milestone points */}
-                        <circle cx="0" cy="150" r="6" fill="#60A5FA" />
-                        <circle cx="300" cy="150" r="6" fill="#60A5FA" />
-                        <circle cx="600" cy="150" r="6" fill="#60A5FA" />
-                        <circle cx="900" cy="150" r="6" fill="#60A5FA" />
-
-                        {/* Vertical lines from points */}
-                        <line x1="0" y1="150" x2="0" y2="50" stroke="rgba(96,165,250,0.5)" strokeWidth="1.5" />
-                        <line x1="300" y1="150" x2="300" y2="220" stroke="rgba(96,165,250,0.5)" strokeWidth="1.5" />
-                        <line x1="600" y1="150" x2="600" y2="50" stroke="rgba(96,165,250,0.5)" strokeWidth="1.5" />
-                        <line x1="900" y1="150" x2="900" y2="220" stroke="rgba(96,165,250,0.5)" strokeWidth="1.5" />
-                    </svg>
-
-                    {/* Milestone text labels */}
-                    <div className="absolute top-0 left-0 w-full h-full pointer-events-none">
-                        <div className="relative w-full h-full">
-                            {/* First milestone - top left */}
-                            <div className="absolute left-[2%] top-0 text-center" style={{ transform: 'translateX(-50%)' }}>
-                                <p className="text-sm md:text-base text-blue-300 font-serif italic leading-tight max-w-[200px]">
-                                    Led engineering division at healthcare<br />
-                                    software vendors (OCSI, TriZetto).
-                                </p>
-                            </div>
-
-                            {/* Second milestone - bottom */}
-                            <div className="absolute left-[25%] bottom-0 text-center" style={{ transform: 'translateX(-50%)' }}>
-                                <p className="text-sm md:text-base text-blue-300 font-serif italic leading-tight max-w-[200px]">
-                                    Served as Interim/Full-time CIO<br />
-                                    for multiple healthcare<br />
-                                    organizations.
-                                </p>
-                            </div>
-
-                            {/* Third milestone - top */}
-                            <div className="absolute left-[50%] top-0 text-center" style={{ transform: 'translateX(-50%)' }}>
-                                <p className="text-sm md:text-base text-blue-300 font-serif italic leading-tight max-w-[200px]">
-                                    Helped a consulting<br />
-                                    firm grow revenue by<br />
-                                    40%.
-                                </p>
-                            </div>
-
-                            {/* Fourth milestone - bottom */}
-                            <div className="absolute left-[75%] bottom-0 text-center" style={{ transform: 'translateX(-50%)' }}>
-                                <p className="text-sm md:text-base text-blue-300 font-serif italic leading-tight max-w-[220px]">
-                                    Founded Wendigo Advisors to<br />
-                                    bring CIO-level expertise to mid-<br />
-                                    market healthcare organizations.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-
-
             </section >
+
+            {/* SECTION 2B: Timeline */}
+            <section className="w-full bg-white overflow-hidden pt-[200px]" id="timeline" aria-label="Timeline">
+                    <div className="w-full overflow-hidden">
+                        <img
+                            src="/group9.png"
+                            alt="Timeline"
+                            className="block h-auto max-w-none"
+                            style={{ width: 'calc(120% - 50px)', transform: 'translateX(-10%)' }}
+                            loading="lazy"
+                        />
+                    </div>
+                </section>
 
             {/* SECTION 3: Technical Environment */}
             < section className="min-h-screen w-full bg-white relative px-8 md:px-16 lg:px-24 py-20 flex items-center" >
