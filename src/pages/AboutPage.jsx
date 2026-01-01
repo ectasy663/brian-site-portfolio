@@ -147,212 +147,383 @@ const AboutPage = () => {
             </section >
 
             {/* SECTION 2B: Timeline */}
-            <section className="w-full bg-white overflow-hidden pt-[200px]" id="timeline" aria-label="Timeline">
-                    <div className="w-full overflow-hidden">
-                        <img
-                            src="/group9.png"
-                            alt="Timeline"
-                            className="block h-auto max-w-none"
-                            style={{ width: 'calc(120% - 100px)', transform: 'translateX(-10%)' }}
-                            loading="lazy"
-                        />
-                    </div>
-                </section>
+            <section className="w-full bg-white overflow-hidden pt-[200px] pb-[150px]" id="timeline" aria-label="Timeline">
+                <div className="w-full overflow-hidden">
+                    <img
+                        src="/group9.png"
+                        alt="Timeline"
+                        className="block h-auto max-w-none"
+                        style={{ width: 'calc(120% - 150px)', transform: 'translateX(-5%)' }}
+                        loading="lazy"
+                    />
+                </div>
+            </section>
 
-            {/* SECTION 3: Technical Environment */}
-            < section className="min-h-screen w-full bg-white relative px-8 md:px-16 lg:px-24 py-20 flex items-center" >
-                <div className="w-full max-w-6xl mx-auto">
-                    <div className="flex flex-col md:flex-row gap-16 md:gap-24">
-                        {/* Left Column */}
-                        <div className="md:w-1/2 space-y-12">
-                            <div>
-                                <div className="flex items-center gap-4 mb-6">
-                                    <span className="text-5xl font-serif text-gray-900">02.</span>
-                                    <span className="text-xs uppercase tracking-[0.5em] text-gray-600 font-bold">Technical Environment</span>
-                                </div>
-                                <h3 className="text-4xl md:text-5xl font-serif text-gray-900 leading-tight mb-6">
-                                    Technical Environment<br />
-                                    Diverse: MBA,<br />
+            {/* SECTION 3: Technical Environment (Reference-Matched Layout) */}
+            <section
+                className="w-full relative px-8 md:px-16 lg:px-24 py-24 md:py-28"
+                style={{ backgroundColor: '#FAF9F6' }}
+                aria-label="Technical Environment"
+            >
+                <div className="w-full">
+                    <div className="relative min-h-[620px] md:min-h-[720px]">
+                        {/* Headline + left/right hairlines */}
+                        <div className="relative z-10 flex items-start">
+                            {/* Left hairline: starts at left edge, shorter length */}
+                            <div className="hidden md:block mt-[108px] -ml-8 md:-ml-16 lg:-ml-24 mr-[50px] w-[200px] md:w-[240px] lg:w-[280px]">
+                                <div id="tech-hairline-left" className="h-px w-full" style={{ backgroundColor: '#D1D1D1' }} />
+                            </div>
+
+                            <div className="inline-block w-fit max-w-[860px] md:-ml-[30px] pr-2" id="tech-headline">
+                                <h3
+                                    className="font-serif text-black tracking-tight"
+                                    style={{ fontSize: '72px', lineHeight: '1.05' }}
+                                >
+                                    Technical Engineering
+                                    <br />
+                                    Degree + MBA{' '}
+                                    <span style={{ color: '#D1D1D1', fontWeight: 300 }}>with</span>
+                                    <br />
                                     Healthcare IT Specialization.
                                 </h3>
-                                <p className="text-gray-600 leading-relaxed">
-                                    Led multiple engineering teams across various industries, bringing deep technical expertise and strategic vision to every project.
-                                </p>
                             </div>
 
-                            <div className="bg-blue-50 p-8 rounded-lg">
-                                <h4 className="text-2xl font-serif text-gray-900 mb-4">CIO at Multiple Organizations</h4>
-                                <p className="text-gray-600 leading-relaxed">
-                                    Served as Chief Information Officer at several healthcare organizations, driving digital transformation and operational excellence.
-                                </p>
+                            {/* Right hairline: starts at right edge, stops before heading */}
+                            <div className="hidden md:block flex-1 mt-[108px] ml-0 -mr-8 md:-mr-16 lg:-mr-24">
+                                <div id="tech-hairline" className="h-px w-full" style={{ backgroundColor: '#D1D1D1' }} />
                             </div>
                         </div>
 
-                        {/* Right Column */}
-                        <div className="md:w-1/2 space-y-12">
-                            <div className="bg-blue-50 p-8 rounded-lg">
-                                <h4 className="text-2xl font-serif text-gray-900 mb-4">Founded Strategic Advisory Firm</h4>
-                                <p className="text-gray-600 leading-relaxed">
-                                    Established Wendigo Advisors to provide CIO-level expertise to healthcare organizations without the full-time commitment.
-                                </p>
+                        {/* Bottom stepped dashed bracket + text */}
+                        <div className="absolute left-0 right-0 bottom-0">
+                            <div className="relative h-[280px] md:h-[320px]">
+                                {/* Dashed "step/L" bracket */}
+                                <div className="absolute inset-0 pointer-events-none opacity-60" aria-hidden="true">
+                                    <div
+                                        className="absolute left-0 bottom-0 border-b border-dashed"
+                                        style={{ width: '54%', borderColor: '#007AFF', borderBottomWidth: '1px' }}
+                                    />
+                                    <div
+                                        className="absolute bottom-0 border-l border-dashed"
+                                        style={{ left: '54%', height: '210px', borderColor: '#007AFF', borderLeftWidth: '1px' }}
+                                    />
+                                    <div
+                                        className="absolute border-t border-dashed"
+                                        style={{ left: '54%', top: '105px', right: 0, borderColor: '#007AFF', borderTopWidth: '1px' }}
+                                    />
+                                </div>
+
+                                {/* Left text block */}
+                                <div
+                                    className="absolute"
+                                    style={{ left: '0%', bottom: '42px', width: '54%' }}
+                                >
+                                    <div className="pl-6 md:pl-10 pr-6 md:pr-10 text-[22px] md:text-[26px] leading-tight">
+                                        <span style={{ color: '#D1D1D1' }}>/</span>{' '}
+                                        <span style={{ color: '#007AFF' }}>Engineering background</span>{' '}
+                                        <span style={{ color: '#D1D1D1' }}>with</span>
+                                        <br />
+                                        <span style={{ color: '#007AFF' }}>MBA-level business leadership.</span>
+                                    </div>
+                                </div>
+
+                                {/* Right text block (slightly higher) */}
+                                <div
+                                    className="absolute"
+                                    style={{ left: '54%', top: '126px', right: 0 }}
+                                >
+                                    <div className="pl-6 md:pl-10 pr-6 md:pr-10 text-[22px] md:text-[26px] leading-tight">
+                                        <span style={{ color: '#D1D1D1' }}>/</span>{' '}
+                                        <span style={{ color: '#007AFF' }}>Focused expertise</span>{' '}
+                                        <span style={{ color: '#D1D1D1' }}>in</span>{' '}
+                                        <span style={{ color: '#007AFF' }}>IT strategy, culture</span>
+                                        <br />
+                                        <span style={{ color: '#007AFF' }}>change, security,</span>{' '}
+                                        <span style={{ color: '#D1D1D1' }}>and</span>{' '}
+                                        <span style={{ color: '#007AFF' }}>compliance.</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* SECTION 4: Expertise (THE RESULTS - reference matched) */}
+            <section
+                className="min-h-screen w-full relative z-30 px-8 md:px-16 lg:px-24 pt-20 md:pt-24 pb-32 md:pb-[210px]"
+                aria-label="Expertise"
+                style={{
+                    background:
+                        'radial-gradient(900px 520px at 20% 15%, rgba(0,123,255,0.10) 0%, rgba(0,123,255,0.00) 58%),\n' +
+                        'radial-gradient(900px 520px at 80% 55%, rgba(0,123,255,0.10) 0%, rgba(0,123,255,0.00) 60%),\n' +
+                        'linear-gradient(180deg, #FFFFFF 0%, #F2F8FF 100%)'
+                }}
+            >
+                {/* Soft mesh accents (top/bottom) */}
+                <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[1200px] h-[280px] blur-2xl opacity-40 pointer-events-none"
+                    style={{
+                        background:
+                            'radial-gradient(closest-side, rgba(0,123,255,0.35), rgba(0,123,255,0.00) 70%)'
+                    }}
+                    aria-hidden="true"
+                />
+                <div className="absolute -bottom-48 left-1/2 -translate-x-1/2 w-[1200px] h-[320px] blur-2xl opacity-30 pointer-events-none"
+                    style={{
+                        background:
+                            'radial-gradient(closest-side, rgba(0,123,255,0.28), rgba(0,123,255,0.00) 72%)'
+                    }}
+                    aria-hidden="true"
+                />
+
+                <div className="w-full max-w-6xl mx-auto relative">
+                    {/* Dashed rule + label (left-positioned) */}
+                    <div className="flex items-center gap-6">
+                        <div className="hidden md:block w-28 border-t border-dashed" style={{ borderColor: 'rgba(0,0,0,0.18)' }} />
+                        <div className="text-[11px] uppercase tracking-[0.35em] text-gray-600">THE RESULTS</div>
+                        <div className="flex-1 border-t border-dashed" style={{ borderColor: 'rgba(0,0,0,0.18)' }} />
+                    </div>
+
+                    {/* Heading + subtext (reference-positioned subtext on desktop) */}
+                    <div className="mt-12 md:mt-16">
+                        <div className="max-w-4xl">
+                            <h3 className="font-serif text-gray-900 leading-[1.05] tracking-tight text-5xl md:text-6xl">
+                                Leading high-impact IT
+                                <br />
+                                turnarounds with measurable
+                                <br />
+                                business outcomes.
+                            </h3>
+                        </div>
+
+                        <p
+                            className="mt-10 text-gray-500 md:mt-0 md:absolute md:top-[339px] md:left-[428px] md:w-[590px] md:h-[116px] font-normal text-[18px] md:text-[24px] leading-[100%] tracking-normal opacity-100"
+                            style={{
+                                fontFamily: "'SF Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+                            }}
+                        >
+                            Strengthened cybersecurity maturity, recovered significant vendor overpayments, stabilized critical
+                            services immediately, and restored confidence in struggling IT environments.
+                        </p>
+                    </div>
+
+                    {/* Staircase infographic */}
+                    <div className="mt-14 md:mt-[144px]">
+                        {/* Mobile: stacked */}
+                        <div className="grid grid-cols-1 gap-6 md:hidden">
+                            <div className="bg-white rounded-md border p-8 shadow-sm" style={{ borderColor: 'rgba(0,123,255,0.35)' }}>
+                                <div className="font-serif italic text-5xl" style={{ color: '#007BFF' }}>$600K+</div>
+                                <div className="mt-2 font-sans text-sm font-semibold text-gray-900">Recovered</div>
+                                <div className="mt-4 text-[10px] tracking-[0.14em] uppercase text-gray-500">Vendor payment identification & cost optimization.</div>
+                            </div>
+                            <div className="bg-white rounded-md border p-8 shadow-sm" style={{ borderColor: 'rgba(0,123,255,0.35)' }}>
+                                <div className="font-serif italic text-5xl" style={{ color: '#007BFF' }}>60 → 90+</div>
+                                <div className="mt-2 font-sans text-sm font-semibold text-gray-900">Security Score</div>
+                                <div className="mt-4 text-[10px] tracking-[0.14em] uppercase text-gray-500">Microsoft security posture transformation.</div>
+                            </div>
+                            <div className="bg-white rounded-md border p-8 shadow-sm" style={{ borderColor: 'rgba(0,123,255,0.35)' }}>
+                                <div className="font-serif italic text-5xl" style={{ color: '#007BFF' }}>0</div>
+                                <div className="mt-2 font-sans text-sm font-semibold text-gray-900">Day 1 Issues</div>
+                                <div className="mt-4 text-[10px] tracking-[0.14em] uppercase text-gray-500">Operational stability delivered.</div>
+                            </div>
+                        </div>
+
+                        {/* Desktop: Exact Staircase + Connector */}
+                        <div className="hidden md:block relative h-[850px] w-full max-w-[1100px] mx-auto">
+                            <svg className="absolute inset-0 w-full h-[1600px] pointer-events-none overflow-visible" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="
+                                        M -100,110 L 100,110 
+                                        M 350,110 L 380,110 Q 400,110 400,130 L 400,310 Q 400,330 420,330 L 440,330
+                                        M 690,330 L 720,330 Q 740,330 740,350 L 740,530 Q 740,550 760,550 L 780,550
+                                        M 1030,550 L 1100,550 L 1100,1210 L 785,1210
+                                    "
+                                    fill="none"
+                                    stroke="#8FB6FF"
+                                    strokeWidth="1.5"
+                                />
+                            </svg>
+
+                            {/* Card 1 */}
+                            <div className="absolute top-0 left-[100px] w-[250px] h-[220px] bg-white rounded-xl border border-blue-200 shadow-[0_4px_20px_rgba(0,0,0,0.05)] z-10 flex flex-col items-center justify-center text-center px-6">
+                                <div className="font-serif italic text-5xl text-blue-500 mb-2">$600K+</div>
+                                <div className="font-sans text-sm font-bold text-gray-900 mb-3">Recovered</div>
+                                <div className="text-[10px] uppercase tracking-widest text-gray-400 font-medium leading-relaxed">
+                                    Vendor payment<br />identification & cost<br />optimization.
+                                </div>
                             </div>
 
-                            <div>
-                                <h4 className="text-2xl font-serif text-gray-900 mb-4">Healthcare IT Specialization</h4>
-                                <p className="text-gray-600 leading-relaxed mb-4">
-                                    Deep expertise in healthcare technology, including:
-                                </p>
-                                <ul className="space-y-2 text-gray-600">
-                                    <li>• Electronic Health Records (EHR)</li>
-                                    <li>• Healthcare Analytics</li>
-                                    <li>• Regulatory Compliance</li>
-                                    <li>• Digital Health Solutions</li>
-                                </ul>
+                            {/* Card 2 */}
+                            <div className="absolute top-[220px] left-[440px] w-[250px] h-[220px] bg-white rounded-xl border border-blue-200 shadow-[0_4px_20px_rgba(0,0,0,0.05)] z-10 flex flex-col items-center justify-center text-center px-6">
+                                <div className="font-serif italic text-5xl text-blue-500 mb-2">60 → 90+</div>
+                                <div className="font-sans text-sm font-bold text-gray-900 mb-3">Security Score</div>
+                                <div className="text-[10px] uppercase tracking-widest text-gray-400 font-medium leading-relaxed">
+                                    Microsoft security<br />posture<br />transformation.
+                                </div>
+                            </div>
+
+                            {/* Card 3 */}
+                            <div className="absolute top-[440px] left-[780px] w-[250px] h-[220px] bg-white rounded-xl border border-blue-200 shadow-[0_4px_20px_rgba(0,0,0,0.05)] z-10 flex flex-col items-center justify-center text-center px-6">
+                                <div className="font-serif italic text-5xl text-blue-500 mb-2">0</div>
+                                <div className="font-sans text-sm font-bold text-gray-900 mb-3">Day-1 Issues</div>
+                                <div className="text-[10px] uppercase tracking-widest text-gray-400 font-medium leading-relaxed">
+                                    Operational stability<br />delivered.
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
-            </section >
-
-            {/* SECTION 4: Leading High-Impact IT */}
-            < section className="min-h-screen w-full bg-gray-50 relative px-8 md:px-16 lg:px-24 py-20 flex items-center" >
-                <div className="w-full max-w-6xl mx-auto">
-                    <div className="mb-16">
-                        <div className="flex items-center gap-4 mb-6">
-                            <span className="text-5xl font-serif text-gray-900">03.</span>
-                            <span className="text-xs uppercase tracking-[0.5em] text-gray-600 font-bold">Expertise</span>
-                        </div>
-                        <h3 className="text-4xl md:text-6xl font-serif text-gray-900 leading-tight">
-                            Leading high-impact IT<br />
-                            improvement with measurable<br />
-                            business outcomes.
-                        </h3>
-                    </div>
-
-                    <div className="grid md:grid-cols-2 gap-8">
-                        <div className="bg-white p-8 rounded-lg shadow-sm">
-                            <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-6">
-                                <span className="text-blue-600 text-2xl font-bold">01</span>
-                            </div>
-                            <h4 className="text-2xl font-serif text-gray-900 mb-4">Strategic Planning</h4>
-                            <p className="text-gray-600 leading-relaxed">
-                                Develop comprehensive IT strategies aligned with business objectives and healthcare industry trends.
-                            </p>
-                        </div>
-
-                        <div className="bg-white p-8 rounded-lg shadow-sm">
-                            <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-6">
-                                <span className="text-blue-600 text-2xl font-bold">02</span>
-                            </div>
-                            <h4 className="text-2xl font-serif text-gray-900 mb-4">Digital Transformation</h4>
-                            <p className="text-gray-600 leading-relaxed">
-                                Guide organizations through complex technology transitions with minimal disruption and maximum value.
-                            </p>
-                        </div>
-
-                        <div className="bg-white p-8 rounded-lg shadow-sm">
-                            <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-6">
-                                <span className="text-blue-600 text-2xl font-bold">03</span>
-                            </div>
-                            <h4 className="text-2xl font-serif text-gray-900 mb-4">Team Leadership</h4>
-                            <p className="text-gray-600 leading-relaxed">
-                                Build and mentor high-performing IT teams that deliver exceptional results.
-                            </p>
-                        </div>
-
-                        <div className="bg-white p-8 rounded-lg shadow-sm">
-                            <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-6">
-                                <span className="text-blue-600 text-2xl font-bold">04</span>
-                            </div>
-                            <h4 className="text-2xl font-serif text-gray-900 mb-4">Vendor Management</h4>
-                            <p className="text-gray-600 leading-relaxed">
-                                Optimize technology partnerships and contracts to maximize ROI and minimize risk.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </section >
+            </section>
 
             {/* SECTION 5: Why I Started Wendigo Advisors */}
-            < section className="min-h-screen w-full bg-white relative px-8 md:px-16 lg:px-24 py-20 flex items-center" >
-                <div className="w-full max-w-6xl mx-auto">
-                    <div className="flex flex-col md:flex-row gap-16 items-center">
-                        <div className="md:w-1/2">
-                            <div className="w-64 h-64 bg-blue-100 rounded-full flex items-center justify-center">
-                                <div className="w-48 h-48 bg-blue-200 rounded-full flex items-center justify-center">
-                                    <span className="text-6xl font-serif text-blue-600">W</span>
+            <section className="min-h-screen w-full bg-white relative px-8 md:px-16 lg:px-24 py-20 flex items-center overflow-visible z-20">
+                <div className="w-full max-w-7xl mx-auto z-10 relative">
+                    <div className="flex flex-col md:flex-row gap-16 md:gap-24 items-center">
+                        {/* Left: Cropped Circle + Ripples */}
+                        <div className="md:w-1/2 relative h-[600px] flex items-center z-20">
+                            {/* Connector Line to Next Section */}
+                            <svg className="absolute top-1/2 left-0 w-full h-[1500px] overflow-visible pointer-events-none z-30" style={{ left: '100px' }}>
+                                <path
+                                    d="M 0,60 V 510 L 230,510"
+                                    fill="none"
+                                    stroke="#374151"
+                                    strokeWidth="1"
+                                />
+                            </svg>
+
+                            {/* Main Cropped Circle (Border Only) */}
+                            <div className="absolute left-[-530px] w-[1260px] h-[1260px] rounded-full border border-blue-50/50 opacity-60"></div>
+
+                            {/* Precisely Positioned Inner Circle */}
+                            <div
+                                className="absolute rounded-full border border-blue-200/40"
+                                style={{
+                                    width: '639px',
+                                    height: '639px',
+                                    top: '-19px',
+                                    left: '-220px',
+                                    borderWidth: '1px',
+                                    background: 'radial-gradient(50% 50% at 50% 50%, rgba(0, 128, 255, 0) 0%, rgba(0, 128, 255, 0.2) 100%)',
+                                    opacity: 1,
+                                    transform: 'rotate(0deg)'
+                                }}
+                            ></div>
+
+                            {/* Concentric Wireframe Circles (Ripples) */}
+                            <div className="absolute left-[-530px] w-[1260px] h-[1260px] flex items-center justify-center">
+                                <div className="absolute w-[80%] h-[80%] rounded-full border border-blue-100/40"></div>
+                                <div className="absolute w-[60%] h-[60%] rounded-full border border-blue-200/40"></div>
+                                <div className="absolute w-[40%] h-[40%] rounded-full border border-blue-300/30"></div>
+
+                                {/* Plant Icon */}
+                                <div className="relative z-10">
+                                    <img
+                                        src="/Plant.png"
+                                        alt="Growth"
+                                        className="w-20 h-20 object-contain opacity-90"
+                                    />
                                 </div>
                             </div>
                         </div>
 
-                        <div className="md:w-1/2">
-                            <div className="flex items-center gap-4 mb-6">
-                                <span className="text-5xl font-serif text-gray-900">04.</span>
-                                <span className="text-xs uppercase tracking-[0.5em] text-gray-600 font-bold">Mission</span>
+                        {/* Right: Text Content */}
+                        <div className="md:w-1/2 pt-12 md:pt-0 pl-6 flex flex-col justify-center">
+                            {/* PRESERVED GAP MARKER for SVG alignment */}
+                            <div className="flex items-center gap-4 mb-8">
+                                <span className="text-5xl md:text-5xl font-serif text-gray-900 leading-none">02.</span>
+                                <span className="text-xs uppercase tracking-[0.2em] text-gray-900 font-bold mt-2">THE GAP</span>
                             </div>
-                            <h3 className="text-4xl md:text-5xl font-serif text-gray-900 leading-tight mb-6">
-                                Why I Started Wendigo<br />
-                                Advisors.
-                            </h3>
-                            <p className="text-gray-600 leading-relaxed mb-4">
-                                After years of leading IT organizations, I recognized a critical gap in the healthcare industry: many organizations need CIO-level expertise but can't justify or afford a full-time executive.
-                            </p>
-                            <p className="text-gray-600 leading-relaxed mb-4">
-                                Healthcare providers face increasingly complex technology decisions that directly impact patient care, operational efficiency, and financial performance. Yet they often lack the strategic IT leadership needed to navigate these challenges.
-                            </p>
-                            <p className="text-gray-600 leading-relaxed">
-                                Wendigo Advisors bridges this gap, providing fractional CIO services and strategic IT advisory to healthcare organizations when they need it most.
-                            </p>
+
+                            {/* Content Block - Left Aligned */}
+                            <div>
+                                {/* Headline - Pitch Black Serif */}
+                                <h3 className="text-5xl md:text-6xl font-serif text-[#000000] leading-[1.1] mb-8">
+                                    Why I Started Wendigo<br />
+                                    Advisors.
+                                </h3>
+
+                                {/* Body - Medium Gray Sans-Serif */}
+                                <div className="space-y-6 text-[#707070] text-lg leading-relaxed font-sans max-w-lg">
+                                    <p>
+                                        Mid-market healthcare organizations face the same IT challenges as large enterprises, security risks, compliance pressure, legacy systems, cultural friction.
+                                    </p>
+                                    <p>
+                                        But can't afford a $250K+ full-time CIO.
+                                    </p>
+                                    <p>
+                                        I founded Wendigo Advisors to fill that gap: CIO-level strategic leadership without the full-time commitment.
+                                    </p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </section >
+            </section>
 
-            {/* SECTION 6: What Sets My IT Advisory Approach Apart */}
-            < section className="min-h-screen w-full bg-gray-900 text-white relative px-8 md:px-16 lg:px-24 py-20 flex items-center" >
-                <div className="w-full max-w-6xl mx-auto">
-                    <div className="mb-16">
-                        <div className="flex items-center gap-4 mb-6">
-                            <span className="text-5xl font-serif text-white">05.</span>
-                            <span className="text-xs uppercase tracking-[0.5em] text-gray-400 font-bold">Approach</span>
+            {/* SECTION 6: The Approach */}
+            <section className="min-h-screen w-full bg-white relative px-8 md:px-16 lg:px-24 py-20 flex items-center overflow-hidden">
+                <div className="w-full max-w-7xl mx-auto relative z-10">
+                    {/* Header */}
+                    <div className="mb-24 md:ml-[350px]">
+                        <div className="flex items-center gap-4 mb-8">
+                            <span className="text-5xl font-serif text-gray-900 leading-none">03.</span>
+                            <span className="text-xs uppercase tracking-[0.2em] text-gray-900 font-bold mt-2">THE APPROACH</span>
                         </div>
-                        <h3 className="text-4xl md:text-6xl font-serif text-white leading-tight mb-8">
+                        <h3 className="text-5xl md:text-6xl font-serif text-gray-900 leading-[1.1]">
                             What Sets My IT Advisory<br />
                             Approach Apart.
                         </h3>
                     </div>
 
-                    <div className="space-y-8">
-                        <div className="border-l-4 border-blue-500 pl-8 py-4">
-                            <h4 className="text-2xl font-serif text-white mb-3">Healthcare-First Mindset</h4>
-                            <p className="text-gray-300 leading-relaxed">
-                                Every recommendation is filtered through the lens of patient care and clinical outcomes, not just technical capabilities.
-                            </p>
+                    {/* Central Line Content */}
+                    <div className="relative">
+                        {/* Central Vertical Line */}
+                        <div className="absolute left-1/2 top-0 bottom-0 w-px bg-gray-300 transform -translate-x-1/2 hidden md:block"></div>
+
+                        {/* Item 1: Culture First (Right) */}
+                        <div className="flex flex-col md:flex-row justify-end mb-24 relative">
+                            <div className="md:w-1/2 md:pl-16 relative">
+                                {/* Connector */}
+                                <div className="hidden md:block absolute top-7 left-0 w-16 h-px bg-gray-300"></div>
+                                <div>
+                                    <h4 className="text-4xl font-serif italic text-gray-900 mb-4">Culture First</h4>
+                                    <p className="text-gray-500 text-lg leading-relaxed font-sans max-w-sm">
+                                        Technology transformation fails without organizational buy-in. I start with people, not systems.
+                                    </p>
+                                </div>
+                            </div>
                         </div>
 
-                        <div className="border-l-4 border-blue-500 pl-8 py-4">
-                            <h4 className="text-2xl font-serif text-white mb-3">Practical, Not Theoretical</h4>
-                            <p className="text-gray-300 leading-relaxed">
-                                Solutions are based on real-world implementation experience, not textbook theory or vendor pitches.
-                            </p>
+                        {/* Item 2: Clarity Over Jargon (Left) */}
+                        <div className="flex flex-col md:flex-row justify-start mb-24 relative">
+                            <div className="md:w-1/2 md:pr-16 md:text-right relative">
+                                {/* Connector */}
+                                <div className="hidden md:block absolute top-7 right-0 w-16 h-px bg-gray-300"></div>
+                                <div className="flex flex-col md:items-end">
+                                    <h4 className="text-4xl font-serif italic text-gray-900 mb-4">Clarity Over Jargon</h4>
+                                    <p className="text-gray-500 text-lg leading-relaxed font-sans max-w-sm">
+                                        CEOs need clear answers, not technical reports—I translate complexity into confident decisions.
+                                    </p>
+                                </div>
+                            </div>
                         </div>
 
-                        <div className="border-l-4 border-blue-500 pl-8 py-4">
-                            <h4 className="text-2xl font-serif text-white mb-3">Vendor-Neutral Guidance</h4>
-                            <p className="text-gray-300 leading-relaxed">
-                                No hidden agendas or commission-based recommendations—just honest advice in your best interest.
-                            </p>
-                        </div>
-
-                        <div className="border-l-4 border-blue-500 pl-8 py-4">
-                            <h4 className="text-2xl font-serif text-white mb-3">Flexible Engagement Models</h4>
-                            <p className="text-gray-300 leading-relaxed">
-                                From project-based consulting to fractional CIO services, we adapt to your needs and budget.
-                            </p>
+                        {/* Item 3: Measurable Results (Right) */}
+                        <div className="flex flex-col md:flex-row justify-end relative">
+                            <div className="md:w-1/2 md:pl-16 relative">
+                                {/* Connector */}
+                                <div className="hidden md:block absolute top-7 left-0 w-16 h-px bg-gray-300"></div>
+                                <div>
+                                    <h4 className="text-4xl font-serif italic text-gray-900 mb-4">Measurable Results</h4>
+                                    <p className="text-gray-500 text-lg leading-relaxed font-sans max-w-sm">
+                                        Consulting should deliver improvements you can measure—security scores, cost savings, operational stability.
+                                    </p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </section >
+            </section>
         </div >
     );
 };
