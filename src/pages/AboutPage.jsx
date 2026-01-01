@@ -153,7 +153,7 @@ const AboutPage = () => {
                             src="/group9.png"
                             alt="Timeline"
                             className="block h-auto max-w-none"
-                            style={{ width: 'calc(120% - 50px)', transform: 'translateX(-10%)' }}
+                            style={{ width: 'calc(120% - 100px)', transform: 'translateX(-10%)' }}
                             loading="lazy"
                         />
                     </div>
