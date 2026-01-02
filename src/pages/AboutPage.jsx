@@ -11,7 +11,7 @@ const AboutPage = () => {
     return (
         <div className="w-full bg-white overflow-x-hidden">
             {/* SECTION 1: Hero Section */}
-            <section className="h-screen w-full bg-[#0B2B5C] relative overflow-hidden flex items-center justify-center px-8 md:px-16 lg:px-24">
+            <section className="h-screen w-full bg-[#0B2B5C] relative overflow-hidden flex items-center justify-center px-5 md:px-16 lg:px-24">
                 <div
                     className="absolute inset-0 pointer-events-none"
                     style={{
@@ -27,7 +27,7 @@ const AboutPage = () => {
                 </div>
 
                 <div className="relative z-10 w-full max-w-7xl mx-auto">
-                    <div className="flex flex-col md:flex-row items-start md:items-center gap-12 md:gap-16">
+                    <div className="flex flex-col md:flex-row items-start md:items-center gap-8 md:gap-16">
                         <div className="flex items-center gap-4">
                             <span className="text-7xl md:text-8xl font-serif text-white leading-none">00.</span>
                             <span
@@ -45,7 +45,7 @@ const AboutPage = () => {
 
                         <div className="flex-1 text-center md:pl-8">
                             <h1
-                                className="text-white text-[40px] md:text-[64px] leading-[1.2] md:leading-[74px] text-center md:text-left"
+                                className="text-white text-[48px] md:text-[64px] leading-[1.1] md:leading-[74px] text-center md:text-left"
                                 style={{
                                     fontFamily: "'Instrument Serif', serif",
                                     fontWeight: 400,
@@ -69,7 +69,7 @@ const AboutPage = () => {
             </section>
 
             {/* SECTION 2: Who I Am - Redesigned */}
-            <section className="relative w-full overflow-hidden px-8 md:px-16 lg:px-24 pt-32 md:pt-64 pb-64 md:pb-128 flex flex-col justify-center items-center"
+            <section className="relative w-full overflow-hidden px-5 md:px-16 lg:px-24 pt-10 md:pt-64 pb-10 md:pb-128 flex flex-col justify-center items-center"
                 style={{
                     background: 'linear-gradient(to bottom, #7da2c5 0%, #f0f4f8 100%)'
                 }}
@@ -87,7 +87,7 @@ const AboutPage = () => {
                 <div className="relative z-10 w-full max-w-4xl mx-auto flex flex-col items-center">
                     {/* Over-title with L-line decoration */}
                     {/* Over-title with L-line decoration */}
-                    <div className="self-start mb-12 relative pl-4 md:pl-20 pt-2 flex items-baseline gap-4">
+                    <div className="self-center md:self-start mb-8 md:mb-12 relative pl-0 md:pl-20 pt-2 flex flex-col md:flex-row items-center md:items-baseline gap-4">
                         {/* L-shaped vector line using pure CSS borders */}
                         <div className="hidden md:block absolute left-0 bottom-1 w-16 h-[500px] border-l border-b border-white opacity-80" />
 
@@ -121,7 +121,7 @@ const AboutPage = () => {
 
                     {/* Main Heading */}
                     <h2
-                        className="text-white self-start pl-4 md:pl-20 text-[40px] md:text-[72px] leading-[1.1] md:leading-[78px]"
+                        className="text-white self-center md:self-start pl-0 md:pl-20 text-[42px] md:text-[72px] leading-[1.1] md:leading-[78px] text-center md:text-left"
                         style={{
                             fontFamily: "'Instrument Serif', serif",
                             fontWeight: 400,
@@ -140,7 +140,7 @@ const AboutPage = () => {
             </section >
 
             {/* SECTION 2B: Timeline */}
-            <section className="w-full bg-white overflow-hidden pt-24 md:pt-[200px] pb-24 md:pb-[150px]" id="timeline" aria-label="Timeline">
+            <section className="w-full bg-white overflow-hidden pt-10 md:pt-[200px] pb-10 md:pb-[150px]" id="timeline" aria-label="Timeline">
                 <div className="w-full overflow-hidden">
                     <img
                         src="/group9.png"
@@ -153,7 +153,7 @@ const AboutPage = () => {
 
             {/* SECTION 3: Technical Environment (Reference-Matched Layout) */}
             <section
-                className="w-full relative px-8 md:px-16 lg:px-24 py-24 md:py-28"
+                className="w-full relative px-5 md:px-16 lg:px-24 py-10 md:py-28"
                 style={{ backgroundColor: '#FAF9F6' }}
                 aria-label="Technical Environment"
             >
@@ -168,7 +168,7 @@ const AboutPage = () => {
 
                             <div className="inline-block w-full md:w-fit max-w-[860px] md:-ml-[30px] pr-2 mb-10 md:mb-0" id="tech-headline">
                                 <h3
-                                    className="font-serif text-black tracking-tight text-[40px] md:text-[72px] leading-[1.1] md:leading-[1.05]"
+                                    className="font-serif text-black tracking-tight text-[42px] md:text-[72px] leading-[1.1] md:leading-[1.05] text-center md:text-left"
                                 >
                                     Technical Engineering
                                     <br />
@@ -188,15 +188,15 @@ const AboutPage = () => {
                         {/* Bottom stepped dashed bracket + text */}
                         <div className="relative md:absolute left-0 right-0 bottom-0 mt-8 md:mt-0">
                             {/* Mobile Simple Stack */}
-                            <div className="flex flex-col gap-6 md:hidden">
-                                <div className="text-[20px] leading-tight">
+                            <div className="flex flex-col gap-4 md:hidden items-center text-center">
+                                <div className="text-[22px] leading-tight">
                                     <span style={{ color: '#D1D1D1' }}>/</span>{' '}
                                     <span style={{ color: '#007AFF' }}>Engineering background</span>{' '}
                                     <span style={{ color: '#D1D1D1' }}>with</span>
                                     <br />
                                     <span style={{ color: '#007AFF' }}>MBA-level business leadership.</span>
                                 </div>
-                                <div className="text-[20px] leading-tight">
+                                <div className="text-[22px] leading-tight">
                                     <span style={{ color: '#D1D1D1' }}>/</span>{' '}
                                     <span style={{ color: '#007AFF' }}>Focused expertise</span>{' '}
                                     <span style={{ color: '#D1D1D1' }}>in</span>{' '}
@@ -264,7 +264,7 @@ const AboutPage = () => {
 
             {/* SECTION 4: Expertise (THE RESULTS - reference matched) */}
             <section
-                className="min-h-screen w-full relative z-30 px-8 md:px-16 lg:px-24 pt-20 md:pt-24 pb-32 md:pb-[210px]"
+                className="min-h-screen w-full relative z-30 px-5 md:px-16 lg:px-24 pt-10 md:pt-24 pb-10 md:pb-[210px]"
                 aria-label="Expertise"
                 style={{
                     background:
@@ -291,7 +291,7 @@ const AboutPage = () => {
 
                 <div className="w-full max-w-6xl mx-auto relative">
                     {/* Dashed rule + label (left-positioned) */}
-                    <div className="flex items-center gap-6">
+                    <div className="flex items-center gap-6 justify-center md:justify-start">
                         <div className="hidden md:block w-28 border-t border-dashed" style={{ borderColor: 'rgba(0,0,0,0.18)' }} />
                         <div className="text-[11px] uppercase tracking-[0.35em] text-gray-600">THE RESULTS</div>
                         <div className="flex-1 border-t border-dashed" style={{ borderColor: 'rgba(0,0,0,0.18)' }} />
@@ -300,7 +300,7 @@ const AboutPage = () => {
                     {/* Heading + subtext (reference-positioned subtext on desktop) */}
                     <div className="mt-12 md:mt-16">
                         <div className="max-w-4xl">
-                            <h3 className="font-serif text-gray-900 leading-[1.05] tracking-tight text-5xl md:text-6xl">
+                            <h3 className="font-serif text-gray-900 leading-[1.05] tracking-tight text-[42px] md:text-6xl text-center md:text-left">
                                 Leading high-impact IT
                                 <br />
                                 turnarounds with measurable
@@ -310,7 +310,7 @@ const AboutPage = () => {
                         </div>
 
                         <p
-                            className="mt-10 text-gray-500 md:mt-0 md:absolute md:top-[339px] md:left-[428px] md:w-[590px] md:h-[116px] font-normal text-[18px] md:text-[24px] leading-[100%] tracking-normal opacity-100"
+                            className="mt-8 text-gray-500 md:mt-0 md:absolute md:top-[339px] md:left-[428px] md:w-[590px] md:h-[116px] font-normal text-[20px] md:text-[24px] leading-[1.3] md:leading-[100%] tracking-normal opacity-100 text-center md:text-left"
                             style={{
                                 fontFamily: "'SF Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
                             }}
@@ -324,17 +324,17 @@ const AboutPage = () => {
                     <div className="mt-14 md:mt-[144px]">
                         {/* Mobile: stacked */}
                         <div className="grid grid-cols-1 gap-6 md:hidden">
-                            <div className="bg-white rounded-md border p-8 shadow-sm" style={{ borderColor: 'rgba(0,123,255,0.35)' }}>
+                            <div className="bg-white rounded-md border p-6 shadow-sm text-center" style={{ borderColor: 'rgba(0,123,255,0.35)' }}>
                                 <div className="font-serif italic text-5xl" style={{ color: '#007BFF' }}>$600K+</div>
                                 <div className="mt-2 font-sans text-sm font-semibold text-gray-900">Recovered</div>
                                 <div className="mt-4 text-[10px] tracking-[0.14em] uppercase text-gray-500">Vendor payment identification & cost optimization.</div>
                             </div>
-                            <div className="bg-white rounded-md border p-8 shadow-sm" style={{ borderColor: 'rgba(0,123,255,0.35)' }}>
+                            <div className="bg-white rounded-md border p-6 shadow-sm text-center" style={{ borderColor: 'rgba(0,123,255,0.35)' }}>
                                 <div className="font-serif italic text-5xl" style={{ color: '#007BFF' }}>60 → 90+</div>
                                 <div className="mt-2 font-sans text-sm font-semibold text-gray-900">Security Score</div>
                                 <div className="mt-4 text-[10px] tracking-[0.14em] uppercase text-gray-500">Microsoft security posture transformation.</div>
                             </div>
-                            <div className="bg-white rounded-md border p-8 shadow-sm" style={{ borderColor: 'rgba(0,123,255,0.35)' }}>
+                            <div className="bg-white rounded-md border p-6 shadow-sm text-center" style={{ borderColor: 'rgba(0,123,255,0.35)' }}>
                                 <div className="font-serif italic text-5xl" style={{ color: '#007BFF' }}>0</div>
                                 <div className="mt-2 font-sans text-sm font-semibold text-gray-900">Day 1 Issues</div>
                                 <div className="mt-4 text-[10px] tracking-[0.14em] uppercase text-gray-500">Operational stability delivered.</div>
@@ -389,9 +389,9 @@ const AboutPage = () => {
             </section>
 
             {/* SECTION 5: Why I Started Wendigo Advisors */}
-            <section className="min-h-screen w-full bg-white relative px-8 md:px-16 lg:px-24 py-20 flex items-center overflow-hidden z-20">
+            <section className="min-h-screen w-full bg-white relative px-5 md:px-16 lg:px-24 py-10 md:py-20 flex items-center overflow-hidden z-20">
                 <div className="w-full max-w-7xl mx-auto z-10 relative">
-                    <div className="flex flex-col md:flex-row gap-16 md:gap-24 items-center">
+                    <div className="flex flex-col md:flex-row gap-10 md:gap-24 items-center">
                         {/* Left: Cropped Circle + Ripples */}
                         <div className="md:w-1/2 relative h-[300px] md:h-[600px] flex items-center justify-center md:justify-start z-20">
                             {/* Connector Line to Next Section */}
@@ -440,9 +440,9 @@ const AboutPage = () => {
                         </div>
 
                         {/* Right: Text Content */}
-                        <div className="md:w-1/2 pt-0 pl-0 md:pl-6 flex flex-col justify-center">
+                        <div className="md:w-1/2 pt-0 pl-0 md:pl-6 flex flex-col justify-center items-center md:items-start">
                             {/* PRESERVED GAP MARKER for SVG alignment */}
-                            <div className="flex items-center gap-4 mb-8">
+                            <div className="flex items-center gap-4 mb-4 md:mb-8">
                                 <span className="text-5xl md:text-5xl font-serif text-gray-900 leading-none">02.</span>
                                 <span className="text-xs uppercase tracking-[0.2em] text-gray-900 font-bold mt-2">THE GAP</span>
                             </div>
@@ -450,13 +450,13 @@ const AboutPage = () => {
                             {/* Content Block - Left Aligned */}
                             <div>
                                 {/* Headline - Pitch Black Serif */}
-                                <h3 className="text-[40px] md:text-6xl font-serif text-[#000000] leading-[1.1] mb-8">
+                                <h3 className="text-[40px] md:text-6xl font-serif text-[#000000] leading-[1.1] mb-6 md:mb-8 text-center md:text-left">
                                     Why I Started Wendigo<br />
                                     Advisors.
                                 </h3>
 
                                 {/* Body - Medium Gray Sans-Serif */}
-                                <div className="space-y-6 text-[#707070] text-lg leading-relaxed font-sans max-w-lg">
+                                <div className="space-y-6 text-[#707070] text-lg leading-relaxed font-sans max-w-lg text-center md:text-left">
                                     <p>
                                         Mid-market healthcare organizations face the same IT challenges as large enterprises, security risks, compliance pressure, legacy systems, cultural friction.
                                     </p>
@@ -474,11 +474,11 @@ const AboutPage = () => {
             </section>
 
             {/* SECTION 6: The Approach */}
-            <section className="min-h-screen w-full bg-white relative px-8 md:px-16 lg:px-24 py-20 flex items-center overflow-hidden">
+            <section className="min-h-screen w-full bg-white relative px-5 md:px-16 lg:px-24 py-10 md:py-20 flex items-center overflow-hidden">
                 <div className="w-full max-w-7xl mx-auto relative z-10">
                     {/* Header */}
-                    <div className="mb-12 md:mb-24 md:ml-[350px]">
-                        <div className="flex items-center gap-4 mb-8">
+                    <div className="mb-8 md:mb-24 md:ml-[350px] flex flex-col items-center md:items-start text-center md:text-left">
+                        <div className="flex items-center gap-4 mb-4 md:mb-8">
                             <span className="text-5xl font-serif text-gray-900 leading-none">03.</span>
                             <span className="text-xs uppercase tracking-[0.2em] text-gray-900 font-bold mt-2">THE APPROACH</span>
                         </div>
@@ -494,12 +494,12 @@ const AboutPage = () => {
                         <div className="absolute left-1/2 top-0 bottom-0 w-px bg-gray-300 transform -translate-x-1/2 hidden md:block"></div>
 
                         {/* Item 1: Culture First (Right) */}
-                        <div className="flex flex-col md:flex-row justify-end mb-24 relative">
-                            <div className="md:w-1/2 md:pl-16 relative">
+                        <div className="flex flex-col md:flex-row justify-end mb-16 md:mb-24 relative">
+                            <div className="md:w-1/2 md:pl-16 relative flex flex-col items-center md:items-start text-center md:text-left">
                                 {/* Connector */}
                                 <div className="hidden md:block absolute top-7 left-0 w-16 h-px bg-gray-300"></div>
                                 <div>
-                                    <h4 className="text-4xl font-serif italic text-gray-900 mb-4">Culture First</h4>
+                                    <h4 className="text-4xl md:text-4xl font-serif italic text-gray-900 mb-4">Culture First</h4>
                                     <p className="text-gray-500 text-lg leading-relaxed font-sans max-w-sm">
                                         Technology transformation fails without organizational buy-in. I start with people, not systems.
                                     </p>
@@ -508,12 +508,12 @@ const AboutPage = () => {
                         </div>
 
                         {/* Item 2: Clarity Over Jargon (Left) */}
-                        <div className="flex flex-col md:flex-row justify-start mb-24 relative">
+                        <div className="flex flex-col md:flex-row justify-start mb-16 md:mb-24 relative">
                             <div className="md:w-1/2 md:pr-16 md:text-right relative">
                                 {/* Connector */}
                                 <div className="hidden md:block absolute top-7 right-0 w-16 h-px bg-gray-300"></div>
-                                <div className="flex flex-col md:items-end">
-                                    <h4 className="text-4xl font-serif italic text-gray-900 mb-4">Clarity Over Jargon</h4>
+                                <div className="flex flex-col items-center md:items-end text-center md:text-right">
+                                    <h4 className="text-4xl md:text-4xl font-serif italic text-gray-900 mb-4">Clarity Over Jargon</h4>
                                     <p className="text-gray-500 text-lg leading-relaxed font-sans max-w-sm">
                                         CEOs need clear answers, not technical reports—I translate complexity into confident decisions.
                                     </p>
@@ -523,11 +523,11 @@ const AboutPage = () => {
 
                         {/* Item 3: Measurable Results (Right) */}
                         <div className="flex flex-col md:flex-row justify-end relative">
-                            <div className="md:w-1/2 md:pl-16 relative">
+                            <div className="md:w-1/2 md:pl-16 relative flex flex-col items-center md:items-start text-center md:text-left">
                                 {/* Connector */}
                                 <div className="hidden md:block absolute top-7 left-0 w-16 h-px bg-gray-300"></div>
                                 <div>
-                                    <h4 className="text-4xl font-serif italic text-gray-900 mb-4">Measurable Results</h4>
+                                    <h4 className="text-4xl md:text-4xl font-serif italic text-gray-900 mb-4">Measurable Results</h4>
                                     <p className="text-gray-500 text-lg leading-relaxed font-sans max-w-sm">
                                         Consulting should deliver improvements you can measure—security scores, cost savings, operational stability.
                                     </p>
