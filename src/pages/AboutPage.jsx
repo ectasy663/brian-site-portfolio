@@ -9,7 +9,7 @@ const PuzzleSVG = ({ className }) => (
 
 const AboutPage = () => {
     return (
-        <div className="w-full bg-white">
+        <div className="w-full bg-white overflow-x-hidden">
             {/* SECTION 1: Hero Section */}
             <section className="h-screen w-full bg-[#0B2B5C] relative overflow-hidden flex items-center justify-center px-8 md:px-16 lg:px-24">
                 <div
@@ -20,10 +20,10 @@ const AboutPage = () => {
                 />
 
                 <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                    <PuzzleSVG className="w-[280px] h-[280px] top-[15%] left-[8%]" />
-                    <PuzzleSVG className="w-[200px] h-[200px] top-[45%] left-[5%]" />
-                    <PuzzleSVG className="w-[320px] h-[320px] top-[10%] right-[15%]" />
-                    <PuzzleSVG className="w-[240px] h-[240px] top-[50%] right-[25%]" />
+                    <PuzzleSVG className="w-[140px] h-[140px] md:w-[280px] md:h-[280px] top-[15%] left-[8%]" />
+                    <PuzzleSVG className="w-[100px] h-[100px] md:w-[200px] md:h-[200px] top-[45%] left-[5%]" />
+                    <PuzzleSVG className="w-[160px] h-[160px] md:w-[320px] md:h-[320px] top-[10%] right-[15%]" />
+                    <PuzzleSVG className="w-[120px] h-[120px] md:w-[240px] md:h-[240px] top-[50%] right-[25%]" />
                 </div>
 
                 <div className="relative z-10 w-full max-w-7xl mx-auto">
@@ -45,15 +45,11 @@ const AboutPage = () => {
 
                         <div className="flex-1 text-center md:pl-8">
                             <h1
-                                className="text-white"
+                                className="text-white text-[40px] md:text-[64px] leading-[1.2] md:leading-[74px] text-center md:text-left"
                                 style={{
                                     fontFamily: "'Instrument Serif', serif",
                                     fontWeight: 400,
-                                    fontSize: '64px',
-                                    lineHeight: '74px',
                                     letterSpacing: '0%',
-                                    verticalAlign: 'middle',
-                                    textAlign: 'center'
                                 }}
                             >
                                 <span className="text-white">I help</span>{' '}
@@ -73,7 +69,7 @@ const AboutPage = () => {
             </section>
 
             {/* SECTION 2: Who I Am - Redesigned */}
-            <section className="relative w-full overflow-hidden px-8 md:px-16 lg:px-24 pt-64 pb-128 flex flex-col justify-center items-center"
+            <section className="relative w-full overflow-hidden px-8 md:px-16 lg:px-24 pt-32 md:pt-64 pb-64 md:pb-128 flex flex-col justify-center items-center"
                 style={{
                     background: 'linear-gradient(to bottom, #7da2c5 0%, #f0f4f8 100%)'
                 }}
@@ -91,17 +87,16 @@ const AboutPage = () => {
                 <div className="relative z-10 w-full max-w-4xl mx-auto flex flex-col items-center">
                     {/* Over-title with L-line decoration */}
                     {/* Over-title with L-line decoration */}
-                    <div className="self-start mb-12 relative pl-20 pt-2 flex items-baseline gap-4">
+                    <div className="self-start mb-12 relative pl-4 md:pl-20 pt-2 flex items-baseline gap-4">
                         {/* L-shaped vector line using pure CSS borders */}
-                        <div className="absolute left-0 bottom-1 w-16 h-[500px] border-l border-b border-white opacity-80" />
+                        <div className="hidden md:block absolute left-0 bottom-1 w-16 h-[500px] border-l border-b border-white opacity-80" />
 
-                        <div className="absolute left-20 bottom-[-10px] flex items-baseline gap-3 whitespace-nowrap">
+                        <div className="md:absolute md:left-20 md:bottom-[-10px] flex items-baseline gap-3 whitespace-nowrap">
                             <span
-                                className="text-white"
+                                className="text-white text-[32px] md:text-[48px]"
                                 style={{
                                     fontFamily: "'Instrument Serif', serif",
                                     fontWeight: 400,
-                                    fontSize: '48px',
                                     lineHeight: '100%',
                                     letterSpacing: '2%'
                                 }}
@@ -126,13 +121,11 @@ const AboutPage = () => {
 
                     {/* Main Heading */}
                     <h2
-                        className="text-white self-start pl-20"
+                        className="text-white self-start pl-4 md:pl-20 text-[40px] md:text-[72px] leading-[1.1] md:leading-[78px]"
                         style={{
                             fontFamily: "'Instrument Serif', serif",
                             fontWeight: 400,
                             fontStyle: 'normal',
-                            fontSize: '72px',
-                            lineHeight: '78px',
                             letterSpacing: '0%',
                             width: '100%',
                             maxWidth: '900px',
@@ -147,13 +140,12 @@ const AboutPage = () => {
             </section >
 
             {/* SECTION 2B: Timeline */}
-            <section className="w-full bg-white overflow-hidden pt-[200px] pb-[150px]" id="timeline" aria-label="Timeline">
+            <section className="w-full bg-white overflow-hidden pt-24 md:pt-[200px] pb-24 md:pb-[150px]" id="timeline" aria-label="Timeline">
                 <div className="w-full overflow-hidden">
                     <img
                         src="/group9.png"
                         alt="Timeline"
-                        className="block h-auto max-w-none"
-                        style={{ width: 'calc(120% - 150px)', transform: 'translateX(-5%)' }}
+                        className="block h-auto max-w-none w-full md:w-[calc(120%-150px)] md:-translate-x-[5%]"
                         loading="lazy"
                     />
                 </div>
@@ -168,16 +160,15 @@ const AboutPage = () => {
                 <div className="w-full">
                     <div className="relative min-h-[620px] md:min-h-[720px]">
                         {/* Headline + left/right hairlines */}
-                        <div className="relative z-10 flex items-start">
+                        <div className="relative z-10 flex flex-col md:flex-row items-start">
                             {/* Left hairline: starts at left edge, shorter length */}
                             <div className="hidden md:block mt-[108px] -ml-8 md:-ml-16 lg:-ml-24 mr-[50px] w-[200px] md:w-[240px] lg:w-[280px]">
                                 <div id="tech-hairline-left" className="h-px w-full" style={{ backgroundColor: '#D1D1D1' }} />
                             </div>
 
-                            <div className="inline-block w-fit max-w-[860px] md:-ml-[30px] pr-2" id="tech-headline">
+                            <div className="inline-block w-full md:w-fit max-w-[860px] md:-ml-[30px] pr-2 mb-10 md:mb-0" id="tech-headline">
                                 <h3
-                                    className="font-serif text-black tracking-tight"
-                                    style={{ fontSize: '72px', lineHeight: '1.05' }}
+                                    className="font-serif text-black tracking-tight text-[40px] md:text-[72px] leading-[1.1] md:leading-[1.05]"
                                 >
                                     Technical Engineering
                                     <br />
@@ -195,8 +186,30 @@ const AboutPage = () => {
                         </div>
 
                         {/* Bottom stepped dashed bracket + text */}
-                        <div className="absolute left-0 right-0 bottom-0">
-                            <div className="relative h-[280px] md:h-[320px]">
+                        <div className="relative md:absolute left-0 right-0 bottom-0 mt-8 md:mt-0">
+                            {/* Mobile Simple Stack */}
+                            <div className="flex flex-col gap-6 md:hidden">
+                                <div className="text-[20px] leading-tight">
+                                    <span style={{ color: '#D1D1D1' }}>/</span>{' '}
+                                    <span style={{ color: '#007AFF' }}>Engineering background</span>{' '}
+                                    <span style={{ color: '#D1D1D1' }}>with</span>
+                                    <br />
+                                    <span style={{ color: '#007AFF' }}>MBA-level business leadership.</span>
+                                </div>
+                                <div className="text-[20px] leading-tight">
+                                    <span style={{ color: '#D1D1D1' }}>/</span>{' '}
+                                    <span style={{ color: '#007AFF' }}>Focused expertise</span>{' '}
+                                    <span style={{ color: '#D1D1D1' }}>in</span>{' '}
+                                    <span style={{ color: '#007AFF' }}>IT strategy, culture</span>
+                                    <br />
+                                    <span style={{ color: '#007AFF' }}>change, security,</span>{' '}
+                                    <span style={{ color: '#D1D1D1' }}>and</span>{' '}
+                                    <span style={{ color: '#007AFF' }}>compliance.</span>
+                                </div>
+                            </div>
+
+                            {/* Desktop Bracket Layout */}
+                            <div className="relative h-[280px] md:h-[320px] hidden md:block">
                                 {/* Dashed "step/L" bracket */}
                                 <div className="absolute inset-0 pointer-events-none opacity-60" aria-hidden="true">
                                     <div
@@ -376,13 +389,13 @@ const AboutPage = () => {
             </section>
 
             {/* SECTION 5: Why I Started Wendigo Advisors */}
-            <section className="min-h-screen w-full bg-white relative px-8 md:px-16 lg:px-24 py-20 flex items-center overflow-visible z-20">
+            <section className="min-h-screen w-full bg-white relative px-8 md:px-16 lg:px-24 py-20 flex items-center overflow-hidden z-20">
                 <div className="w-full max-w-7xl mx-auto z-10 relative">
                     <div className="flex flex-col md:flex-row gap-16 md:gap-24 items-center">
                         {/* Left: Cropped Circle + Ripples */}
-                        <div className="md:w-1/2 relative h-[600px] flex items-center z-20">
+                        <div className="md:w-1/2 relative h-[300px] md:h-[600px] flex items-center justify-center md:justify-start z-20">
                             {/* Connector Line to Next Section */}
-                            <svg className="absolute top-1/2 left-0 w-full h-[1500px] overflow-visible pointer-events-none z-30" style={{ left: '100px' }}>
+                            <svg className="hidden md:block absolute top-1/2 left-0 w-full h-[1500px] overflow-visible pointer-events-none z-30" style={{ left: '100px' }}>
                                 <path
                                     d="M 0,60 V 510 L 230,510"
                                     fill="none"
@@ -391,12 +404,12 @@ const AboutPage = () => {
                                 />
                             </svg>
 
-                            {/* Main Cropped Circle (Border Only) */}
-                            <div className="absolute left-[-530px] w-[1260px] h-[1260px] rounded-full border border-blue-50/50 opacity-60"></div>
+                            {/* Main Cropped Circle (Border Only) - Desktop Only */}
+                            <div className="hidden md:block absolute left-[-530px] w-[1260px] h-[1260px] rounded-full border border-blue-50/50 opacity-60"></div>
 
-                            {/* Precisely Positioned Inner Circle */}
+                            {/* Precisely Positioned Inner Circle - Desktop Only */}
                             <div
-                                className="absolute rounded-full border border-blue-200/40"
+                                className="hidden md:block absolute rounded-full border border-blue-200/40"
                                 style={{
                                     width: '639px',
                                     height: '639px',
@@ -409,25 +422,25 @@ const AboutPage = () => {
                                 }}
                             ></div>
 
-                            {/* Concentric Wireframe Circles (Ripples) */}
-                            <div className="absolute left-[-530px] w-[1260px] h-[1260px] flex items-center justify-center">
-                                <div className="absolute w-[80%] h-[80%] rounded-full border border-blue-100/40"></div>
-                                <div className="absolute w-[60%] h-[60%] rounded-full border border-blue-200/40"></div>
-                                <div className="absolute w-[40%] h-[40%] rounded-full border border-blue-300/30"></div>
+                            {/* Concentric Wireframe Circles (Ripples) - Mobile Simplified */}
+                            <div className="md:absolute md:left-[-530px] md:w-[1260px] md:h-[1260px] flex items-center justify-center">
+                                <div className="hidden md:block absolute w-[80%] h-[80%] rounded-full border border-blue-100/40"></div>
+                                <div className="absolute w-[200px] h-[200px] md:w-[60%] md:h-[60%] rounded-full border border-blue-200/40"></div>
+                                <div className="absolute w-[140px] h-[140px] md:w-[40%] md:h-[40%] rounded-full border border-blue-300/30"></div>
 
                                 {/* Plant Icon */}
                                 <div className="relative z-10">
                                     <img
                                         src="/Plant.png"
                                         alt="Growth"
-                                        className="w-20 h-20 object-contain opacity-90"
+                                        className="w-16 h-16 md:w-20 md:h-20 object-contain opacity-90"
                                     />
                                 </div>
                             </div>
                         </div>
 
                         {/* Right: Text Content */}
-                        <div className="md:w-1/2 pt-12 md:pt-0 pl-6 flex flex-col justify-center">
+                        <div className="md:w-1/2 pt-0 pl-0 md:pl-6 flex flex-col justify-center">
                             {/* PRESERVED GAP MARKER for SVG alignment */}
                             <div className="flex items-center gap-4 mb-8">
                                 <span className="text-5xl md:text-5xl font-serif text-gray-900 leading-none">02.</span>
@@ -437,7 +450,7 @@ const AboutPage = () => {
                             {/* Content Block - Left Aligned */}
                             <div>
                                 {/* Headline - Pitch Black Serif */}
-                                <h3 className="text-5xl md:text-6xl font-serif text-[#000000] leading-[1.1] mb-8">
+                                <h3 className="text-[40px] md:text-6xl font-serif text-[#000000] leading-[1.1] mb-8">
                                     Why I Started Wendigo<br />
                                     Advisors.
                                 </h3>
@@ -464,12 +477,12 @@ const AboutPage = () => {
             <section className="min-h-screen w-full bg-white relative px-8 md:px-16 lg:px-24 py-20 flex items-center overflow-hidden">
                 <div className="w-full max-w-7xl mx-auto relative z-10">
                     {/* Header */}
-                    <div className="mb-24 md:ml-[350px]">
+                    <div className="mb-12 md:mb-24 md:ml-[350px]">
                         <div className="flex items-center gap-4 mb-8">
                             <span className="text-5xl font-serif text-gray-900 leading-none">03.</span>
                             <span className="text-xs uppercase tracking-[0.2em] text-gray-900 font-bold mt-2">THE APPROACH</span>
                         </div>
-                        <h3 className="text-5xl md:text-6xl font-serif text-gray-900 leading-[1.1]">
+                        <h3 className="text-[40px] md:text-6xl font-serif text-gray-900 leading-[1.1]">
                             What Sets My IT Advisory<br />
                             Approach Apart.
                         </h3>
